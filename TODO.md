@@ -31,3 +31,11 @@ ___
 
 Add list-parser.py after cleaning it up a little - just for reference
 The issue there is that List_X.txt is missing the name of the list, so even if someone uses the python script, they still have to edit the generated yaml file to add the list name at the start of the file
+___
+
+Add the remaining 2 Persian books in the repo
+___
+
+Mark the text files as deprecated so that someone does not spend time fixing it
+Make it clear that we WILL NOT BE supporting text files anymore. 
+If there is a genuine use-case, someone can write a script that converts a .yaml poem into a .txt poem
