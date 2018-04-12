@@ -27,4 +27,7 @@ ___
 
 Anyone can help fix typos using this repo
 Go over workflow for someone without technical background
+___
 
+Add list-parser.py after cleaning it up a little - just for reference
+The issue there is that List_X.txt is missing the name of the list, so even if someone uses the python script, they still have to edit the generated yaml file to add the list name at the start of the file
