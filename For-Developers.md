@@ -3,7 +3,7 @@
 
 ## Files Types
 There are 3 types of YAML files
-* [List Of Lists](#lists-of-lists)
+* [List Of Lists](#list-of-lists)
 * [List](#list)
 * [Poem](#poem)
 
