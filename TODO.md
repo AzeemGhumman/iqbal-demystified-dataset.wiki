@@ -1,3 +1,3 @@
-Scratchpad for action items regarding this wiki
-___
-Add list for 006 - missing
+# Scratchpad for action items regarding this wiki
+
+* Add list for 006 - missing
